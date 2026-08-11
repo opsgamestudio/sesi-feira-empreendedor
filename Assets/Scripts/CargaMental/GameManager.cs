@@ -27,6 +27,8 @@ namespace CargaMental
         [Header("Panels")]
         [SerializeField] private GameObject _startPanel;
         [SerializeField] private GameObject _gamePanel;
+        [SerializeField] private GameObject _endGamePanel;
+        [SerializeField] private EndGamePanel _endGameController;
 
         [Header("Start Panel")]
         [Tooltip("TMP label on the Start panel showing the score from the last completed round.")]
@@ -97,6 +99,7 @@ namespace CargaMental
             _hudView?.SetTime(_difficulty != null ? _difficulty.roundDuration : 60f);
 
             _startPanel?.SetActive(false);
+            _endGamePanel?.SetActive(false);
             _gamePanel?.SetActive(true);
 
             State = GameState.Playing;
@@ -126,13 +129,13 @@ namespace CargaMental
             if (_lastScoreText != null)
                 _lastScoreText.text = $"Último score: {_score}";
 
-            _gamePanel?.SetActive(false);
-            _startPanel?.SetActive(true);
+            ShowEndGamePanel();
+            _endGameController.SetScore(_tally);
 
             // Log distribution for future profile screen hook
-            Debug.Log($"[CargaMental] Round ended — Score: {_score}");
-            foreach (var kv in _tally)
-                Debug.Log($"  {kv.Key}: {kv.Value} item(s)");
+            //Debug.Log($"[CargaMental] Round ended — Score: {_score}");
+            //foreach (var kv in _tally)
+            //    Debug.Log($"  {kv.Key}: {kv.Value} item(s)");
         }
 
         // ── Spawner callbacks ─────────────────────────────────────────────
@@ -203,10 +206,17 @@ namespace CargaMental
             _subscribedItems.Remove(item);
         }
 
-        private void ShowStartPanel()
+        public void ShowStartPanel()
         {
             _startPanel?.SetActive(true);
             _gamePanel?.SetActive(false);
+            _endGamePanel?.SetActive(false);
+        }
+
+        private void ShowEndGamePanel() {
+            _startPanel?.SetActive(false);
+            _gamePanel?.SetActive(false);
+            _endGamePanel?.SetActive(true);
         }
     }
 }

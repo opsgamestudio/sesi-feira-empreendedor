@@ -13,10 +13,10 @@ MonoBehaviour:
   m_Name: DifficultySettings
   m_EditorClassIdentifier: CargaMental::CargaMental.DifficultySettings
   roundDuration: 60
-  startFallSpeed: 120
-  endFallSpeed: 320
-  startSpawnInterval: 1.8
-  endSpawnInterval: 0.6
+  startFallSpeed: 50
+  endFallSpeed: 200
+  startSpawnInterval: 3
+  endSpawnInterval: 1
   rampCurve:
     serializedVersion: 2
     m_Curve:
