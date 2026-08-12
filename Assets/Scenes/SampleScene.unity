@@ -308,7 +308,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 158.92206, y: -140}
+  m_AnchoredPosition: {x: 158.92188, y: -140}
   m_SizeDelta: {x: 301.84412, y: 256}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &379838212
@@ -433,7 +433,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: 400}
+  m_AnchoredPosition: {x: 0, y: 418}
   m_SizeDelta: {x: 966.0508, y: 130}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &478933408
@@ -2803,7 +2803,8 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "Voc\xEA carrega mais do que precisa. Nem tudo depende s\xF3 de voc\xEA."
+  m_text: "Voc\xEA \xE9 adapt\xE1vel, seu jeito de lidar com a carga mental ainda
+    est\xE1 se definindo"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}

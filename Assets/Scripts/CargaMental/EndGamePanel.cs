@@ -107,6 +107,9 @@ namespace CargaMental {
             } else if ( IsProcrastinator(percentages) ) {
                 _diagnosticTitle.text = "Procrastinador";
                 _diagnosticText.text = "Você adia muito. Algumas coisas pedem ação antes que fiquem maiores.";
+            } else {
+                _diagnosticTitle.text = "Em Construção";
+                _diagnosticText.text = "Você é adaptável, seu jeito de lidar com a carga mental ainda está se definindo";
             }
         }
     }
