@@ -1,8 +1,9 @@
 using System;
 using System.Collections.Generic;
+using TMPro;
+using Unity.VectorGraphics.Editor;
 using UnityEngine;
 using UnityEngine.EventSystems;
-using TMPro;
 
 namespace CargaMental
 {
@@ -129,6 +130,8 @@ namespace CargaMental
             if (_lastScoreText != null)
                 _lastScoreText.text = $"Último score: {_score}";
 
+
+            AudioManager.Instance.PlaySfx(SFXType.End);
             ShowEndGamePanel();
             _endGameController.SetScore(_tally);
 
@@ -144,6 +147,7 @@ namespace CargaMental
         {
             item.OnReleased += OnItemReleased;
             _subscribedItems.Add(item);
+            AudioManager.Instance.PlaySfx(SFXType.Spawn);
         }
 
         private void OnItemReachedBottom(FallingItem item)
@@ -183,6 +187,9 @@ namespace CargaMental
 
                 UnsubscribeItem(item);
                 _spawner?.ReturnToPool(item);
+
+
+                AudioManager.Instance.PlaySfx(SFXType.Drop);
             }
             else
             {
