@@ -1,7 +1,6 @@
 using System;
 using System.Collections.Generic;
 using TMPro;
-using Unity.VectorGraphics.Editor;
 using UnityEngine;
 using UnityEngine.EventSystems;
 
