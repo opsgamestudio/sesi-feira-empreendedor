@@ -96,7 +96,7 @@ namespace CargaMental
                 _tally[type] = 0;
 
             _hudView?.SetScore(0);
-            _hudView?.SetTime(_difficulty != null ? _difficulty.roundDuration : 60f);
+            _hudView?.ResetTime(_difficulty != null ? _difficulty.roundDuration : 60f);
 
             _startPanel?.SetActive(false);
             _endGamePanel?.SetActive(false);

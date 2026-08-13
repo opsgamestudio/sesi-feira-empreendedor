@@ -1,0 +1,1222 @@
+fileFormatVersion: 2
+guid: fb3833146096d5741a99825c93cd4ebb
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6444519726868043614
+    second: logo_carga_mental_0
+  - first:
+      213: -3777902885237853991
+    second: logo_carga_mental_1
+  - first:
+      213: -8922092048887076813
+    second: logo_carga_mental_2
+  - first:
+      213: -4536150823067155927
+    second: logo_carga_mental_3
+  - first:
+      213: -4001888601795328733
+    second: logo_carga_mental_4
+  - first:
+      213: 1095886076301928015
+    second: logo_carga_mental_5
+  - first:
+      213: -989621186215072158
+    second: logo_carga_mental_6
+  - first:
+      213: -8044456377225685657
+    second: logo_carga_mental_7
+  - first:
+      213: -3011324942326996577
+    second: logo_carga_mental_8
+  - first:
+      213: -8709955721871033410
+    second: logo_carga_mental_9
+  - first:
+      213: 5512430156117777021
+    second: logo_carga_mental_10
+  - first:
+      213: -5387225059242709740
+    second: logo_carga_mental_11
+  - first:
+      213: 5545873239519073011
+    second: logo_carga_mental_12
+  - first:
+      213: -1264484962868306695
+    second: logo_carga_mental_13
+  - first:
+      213: 9057393095489016533
+    second: logo_carga_mental_14
+  - first:
+      213: -3446284468521816522
+    second: logo_carga_mental_15
+  - first:
+      213: 2163795140738446818
+    second: logo_carga_mental_16
+  - first:
+      213: -4970745705466170357
+    second: logo_carga_mental_17
+  - first:
+      213: 526339077521215650
+    second: logo_carga_mental_18
+  - first:
+      213: -3628697948718697997
+    second: logo_carga_mental_19
+  - first:
+      213: -569435096300182281
+    second: logo_carga_mental_20
+  - first:
+      213: -3527818446445429363
+    second: logo_carga_mental_21
+  - first:
+      213: -8829707995593992427
+    second: logo_carga_mental_22
+  - first:
+      213: 2623265236947084004
+    second: logo_carga_mental_23
+  - first:
+      213: -385389851058701270
+    second: logo_carga_mental_24
+  - first:
+      213: 3221610199727005531
+    second: logo_carga_mental_25
+  - first:
+      213: -6028474154846394140
+    second: logo_carga_mental_26
+  - first:
+      213: -9111425056228164738
+    second: logo_carga_mental_27
+  - first:
+      213: -6147446326491892191
+    second: logo_carga_mental_28
+  - first:
+      213: -2651695377354300695
+    second: logo_carga_mental_29
+  - first:
+      213: 1089987100857020938
+    second: logo_carga_mental_30
+  - first:
+      213: 1144080297024786268
+    second: logo_carga_mental_31
+  - first:
+      213: 2506833998655052694
+    second: logo_carga_mental_32
+  - first:
+      213: -3925972647974663186
+    second: logo_carga_mental_33
+  - first:
+      213: -630733610485615328
+    second: logo_carga_mental_34
+  - first:
+      213: -5041990664401896398
+    second: logo_carga_mental_35
+  - first:
+      213: -7811554683719586589
+    second: logo_carga_mental_36
+  - first:
+      213: 6315970834965915204
+    second: logo_carga_mental_37
+  - first:
+      213: 4680588094661584709
+    second: logo_carga_mental_38
+  - first:
+      213: -3529754496248719603
+    second: logo_carga_mental_39
+  - first:
+      213: 4256201922960334470
+    second: logo_carga_mental_40
+  - first:
+      213: 1009493004389280495
+    second: logo_carga_mental_41
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: logo_carga_mental_0
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 252
+        width: 112
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5797fb0c888f6950800000000000000
+      internalID: 6444519726868043614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: logo_carga_mental_1
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 140
+        width: 112
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d079719751329bc0800000000000000
+      internalID: -3777902885237853991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: logo_carga_mental_2
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 252
+        width: 112
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 338afb48d8c5e2480800000000000000
+      internalID: -8922092048887076813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: logo_carga_mental_3
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 140
+        width: 112
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9228c772cda5c01c0800000000000000
+      internalID: -4536150823067155927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: logo_carga_mental_4
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 228
+        width: 61
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3250e43058f6678c0800000000000000
+      internalID: -4001888601795328733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: logo_carga_mental_5
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 228
+        width: 69
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f46e544849e553f00800000000000000
+      internalID: 1095886076301928015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: logo_carga_mental_6
+      rect:
+        serializedVersion: 2
+        x: 433
+        y: 229
+        width: 59
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26e237d36c82442f0800000000000000
+      internalID: -989621186215072158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: logo_carga_mental_7
+      rect:
+        serializedVersion: 2
+        x: 507
+        y: 228
+        width: 66
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7655658db895c5090800000000000000
+      internalID: -8044456377225685657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: logo_carga_mental_8
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 228
+        width: 69
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f91635d6bef9536d0800000000000000
+      internalID: -3011324942326996577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: logo_carga_mental_9
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 131
+        width: 83
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebbfe741b65002780800000000000000
+      internalID: -8709955721871033410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: logo_carga_mental_10
+      rect:
+        serializedVersion: 2
+        x: 381
+        y: 131
+        width: 55
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7a1d885506108c40800000000000000
+      internalID: 5512430156117777021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: logo_carga_mental_11
+      rect:
+        serializedVersion: 2
+        x: 454
+        y: 131
+        width: 68
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41d61c2f95bbc35b0800000000000000
+      internalID: -5387225059242709740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: logo_carga_mental_12
+      rect:
+        serializedVersion: 2
+        x: 534
+        y: 131
+        width: 69
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f211eaf356e6fc40800000000000000
+      internalID: 5545873239519073011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: logo_carga_mental_13
+      rect:
+        serializedVersion: 2
+        x: 607
+        y: 131
+        width: 78
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fc596430a5a37ee0800000000000000
+      internalID: -1264484962868306695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: logo_carga_mental_14
+      rect:
+        serializedVersion: 2
+        x: 697
+        y: 131
+        width: 55
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d2d2bf380352bd70800000000000000
+      internalID: 9057393095489016533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: logo_carga_mental_15
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 99
+        width: 122
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63eafcaf8865c20d0800000000000000
+      internalID: -3446284468521816522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: logo_carga_mental_16
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 49
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e57e6a5738570e10800000000000000
+      internalID: 2163795140738446818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: logo_carga_mental_17
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 49
+        width: 21
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b04f3e4fd1d540bb0800000000000000
+      internalID: -4970745705466170357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: logo_carga_mental_18
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 49
+        width: 23
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a01f033a9eed4700800000000000000
+      internalID: 526339077521215650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: logo_carga_mental_19
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 49
+        width: 23
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f1fe69f07644adc0800000000000000
+      internalID: -3628697948718697997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: logo_carga_mental_20
+      rect:
+        serializedVersion: 2
+        x: 380
+        y: 49
+        width: 20
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f423620cc5f818f0800000000000000
+      internalID: -569435096300182281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: logo_carga_mental_21
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 49
+        width: 7
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8dbc8b60dbaa0fc0800000000000000
+      internalID: -3527818446445429363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: logo_carga_mental_22
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 49
+        width: 21
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 517913c1c53967580800000000000000
+      internalID: -8829707995593992427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: logo_carga_mental_23
+      rect:
+        serializedVersion: 2
+        x: 444
+        y: 49
+        width: 18
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e2acd795d5b76420800000000000000
+      internalID: 2623265236947084004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: logo_carga_mental_24
+      rect:
+        serializedVersion: 2
+        x: 479
+        y: 49
+        width: 23
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2cfa9be8f1d6aaf0800000000000000
+      internalID: -385389851058701270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: logo_carga_mental_25
+      rect:
+        serializedVersion: 2
+        x: 506
+        y: 49
+        width: 20
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5fd087686575bc20800000000000000
+      internalID: 3221610199727005531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: logo_carga_mental_26
+      rect:
+        serializedVersion: 2
+        x: 529
+        y: 49
+        width: 22
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e8e1c642be865ca0800000000000000
+      internalID: -6028474154846394140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: logo_carga_mental_27
+      rect:
+        serializedVersion: 2
+        x: 554
+        y: 49
+        width: 18
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7b3ded8f27bd8180800000000000000
+      internalID: -9111425056228164738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: logo_carga_mental_28
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 49
+        width: 19
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 126bba9f222efaaa0800000000000000
+      internalID: -6147446326491892191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: logo_carga_mental_29
+      rect:
+        serializedVersion: 2
+        x: 613
+        y: 45
+        width: 24
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e260448a19433bd0800000000000000
+      internalID: -2651695377354300695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: logo_carga_mental_30
+      rect:
+        serializedVersion: 2
+        x: 642
+        y: 49
+        width: 20
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0237544e79602f00800000000000000
+      internalID: 1089987100857020938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: logo_carga_mental_31
+      rect:
+        serializedVersion: 2
+        x: 668
+        y: 49
+        width: 18
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5f8fa2f7f690ef00800000000000000
+      internalID: 1144080297024786268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: logo_carga_mental_32
+      rect:
+        serializedVersion: 2
+        x: 702
+        y: 49
+        width: 22
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69bd4b07d301ac220800000000000000
+      internalID: 2506833998655052694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: logo_carga_mental_33
+      rect:
+        serializedVersion: 2
+        x: 727
+        y: 49
+        width: 21
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eeb02976da42489c0800000000000000
+      internalID: -3925972647974663186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: logo_carga_mental_34
+      rect:
+        serializedVersion: 2
+        x: 750
+        y: 49
+        width: 23
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 025fa1f7f1f2f37f0800000000000000
+      internalID: -630733610485615328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: logo_carga_mental_35
+      rect:
+        serializedVersion: 2
+        x: 777
+        y: 49
+        width: 20
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23c3d7f4430470ab0800000000000000
+      internalID: -5041990664401896398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: logo_carga_mental_36
+      rect:
+        serializedVersion: 2
+        x: 802
+        y: 49
+        width: 19
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ecea5d0768c79390800000000000000
+      internalID: -7811554683719586589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: logo_carga_mental_37
+      rect:
+        serializedVersion: 2
+        x: 826
+        y: 49
+        width: 19
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 446eeddc206d6a750800000000000000
+      internalID: 6315970834965915204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: logo_carga_mental_38
+      rect:
+        serializedVersion: 2
+        x: 850
+        y: 49
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 547e932c21ac4f040800000000000000
+      internalID: 4680588094661584709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: logo_carga_mental_39
+      rect:
+        serializedVersion: 2
+        x: 879
+        y: 49
+        width: 21
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d07d1c2bcfac30fc0800000000000000
+      internalID: -3529754496248719603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: logo_carga_mental_40
+      rect:
+        serializedVersion: 2
+        x: 904
+        y: 49
+        width: 22
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68e926e3911111b30800000000000000
+      internalID: 4256201922960334470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: logo_carga_mental_41
+      rect:
+        serializedVersion: 2
+        x: 931
+        y: 49
+        width: 18
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fea6dd9f980720e00800000000000000
+      internalID: 1009493004389280495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      logo_carga_mental_0: 6444519726868043614
+      logo_carga_mental_1: -3777902885237853991
+      logo_carga_mental_10: 5512430156117777021
+      logo_carga_mental_11: -5387225059242709740
+      logo_carga_mental_12: 5545873239519073011
+      logo_carga_mental_13: -1264484962868306695
+      logo_carga_mental_14: 9057393095489016533
+      logo_carga_mental_15: -3446284468521816522
+      logo_carga_mental_16: 2163795140738446818
+      logo_carga_mental_17: -4970745705466170357
+      logo_carga_mental_18: 526339077521215650
+      logo_carga_mental_19: -3628697948718697997
+      logo_carga_mental_2: -8922092048887076813
+      logo_carga_mental_20: -569435096300182281
+      logo_carga_mental_21: -3527818446445429363
+      logo_carga_mental_22: -8829707995593992427
+      logo_carga_mental_23: 2623265236947084004
+      logo_carga_mental_24: -385389851058701270
+      logo_carga_mental_25: 3221610199727005531
+      logo_carga_mental_26: -6028474154846394140
+      logo_carga_mental_27: -9111425056228164738
+      logo_carga_mental_28: -6147446326491892191
+      logo_carga_mental_29: -2651695377354300695
+      logo_carga_mental_3: -4536150823067155927
+      logo_carga_mental_30: 1089987100857020938
+      logo_carga_mental_31: 1144080297024786268
+      logo_carga_mental_32: 2506833998655052694
+      logo_carga_mental_33: -3925972647974663186
+      logo_carga_mental_34: -630733610485615328
+      logo_carga_mental_35: -5041990664401896398
+      logo_carga_mental_36: -7811554683719586589
+      logo_carga_mental_37: 6315970834965915204
+      logo_carga_mental_38: 4680588094661584709
+      logo_carga_mental_39: -3529754496248719603
+      logo_carga_mental_4: -4001888601795328733
+      logo_carga_mental_40: 4256201922960334470
+      logo_carga_mental_41: 1009493004389280495
+      logo_carga_mental_5: 1095886076301928015
+      logo_carga_mental_6: -989621186215072158
+      logo_carga_mental_7: -8044456377225685657
+      logo_carga_mental_8: -3011324942326996577
+      logo_carga_mental_9: -8709955721871033410
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
